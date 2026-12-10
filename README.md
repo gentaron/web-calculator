@@ -1,23 +1,17 @@
-# calculator
+# ブラウザー電卓
 
-> A CSS project by gentaron
+## 対象
 
-## Overview
+HTML、CSS、JavaScript で実装した電卓です。画面上の入力と計算結果をブラウザーで確認できます。
 
-This is a CSS project. Please see the source code for details.
+## ローカル確認
 
-## Tech Stack
-
-- Language: CSS, HTML, JavaScript
-- Architecture: flat
-
-## Getting Started
-
-```bash
-git clone https://github.com/gentaron/calculator.git
-cd calculator
+```sh
+python3 -m http.server 8000
 ```
 
-## License
+`http://localhost:8000/index.html` を開きます。
 
-MIT
+## ライセンス
+
+[MIT ライセンス](LICENSE)を参照してください。
